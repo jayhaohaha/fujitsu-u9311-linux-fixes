@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Wake Screen on Resume
+Comment=Turn on display and wake lock screen immediately when lid opens or resuming from sleep
+Exec=__HOME__/.local/bin/wake-screen-on-resume.sh
+OnlyShowIn=XFCE;
+X-XFCE-Autostart-Override=true
+Terminal=false
+NoDisplay=true
