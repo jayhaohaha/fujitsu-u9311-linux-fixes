@@ -1,0 +1,6 @@
+*.aml
+*.dsl
+*.dsl.orig
+override/
+*.log
+*.bak
